@@ -1,0 +1,27 @@
+@use 'hero';
+@use 'infos';
+@use 'button';
+@use 'event';
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container{
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+
+    @media (max-width: 640px){
+        max-width: 80%;        
+    }
+
+    @media (max-width: 1024px){
+        max-width: 90%;        
+    }
+}
